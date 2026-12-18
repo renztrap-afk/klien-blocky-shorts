@@ -11,6 +11,12 @@ A Claude skill that makes vertical story Shorts with blocky people, written as c
 You tell Claude the story. Claude writes the script, the captions, the cast and every shot as three.js code, checks
 its own stills, and gives you a preview in your browser and then an MP4.
 
+![Stills from "He covered his sons"](docs/example-covered-his-sons.jpg)
+
+*Stills from "He covered his sons", the 28-second film this skill was made from. That film retells a Short by another
+creator, so its script, caption text and voice are not in this repository, and the boys' hair in it came from the
+Roblox catalog. The skill makes hair in code instead, and ships the demo below. Credits: [THIRD_PARTY.md](THIRD_PARTY.md).*
+
 ![Stills from the demo film](docs/demo-stills.jpg)
 
 The demo film in `template/` is a 10-second made-up story, "The wallet". It is fiction.

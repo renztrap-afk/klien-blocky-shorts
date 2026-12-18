@@ -4,8 +4,8 @@ The skill's own code and documents are MIT licensed (see `LICENSE`, Copyright (c
 made by other people and keep their own licences. The full licence texts are in `licenses/`.
 
 **This project is not affiliated with, endorsed by or sponsored by Roblox Corporation.** "Roblox" is a trademark of
-Roblox Corporation. The blocky people are an original design drawn in code; no Roblox assets, catalog items or logos
-are included.
+Roblox Corporation. The blocky people are an original design drawn in code; no Roblox asset files, catalog files or
+logos are included. One example picture shows catalog hair from an earlier film; see "The example picture" below.
 
 ## What you must credit
 
@@ -27,6 +27,17 @@ Nothing else in the skill needs a credit in your film, though crediting is alway
 | Suburban Parking Area (sky and reflections for the street) | `template/assets/tex/street_1k.hdr`, `street_soft.jpg` | Poly Haven, https://polyhaven.com/a/suburban_parking_area | CC0 1.0 (`licenses/CC0-1.0.txt`) | Resized; a blurred copy made for the backdrop. |
 | Asphalt015, Wood092, Plaster001, Plaster002, Plaster003 | `template/assets/tex/asphalt*.jpg`, `orangewood.jpg`, `wood_n.jpg`, `plaster*.jpg`, `stucco*.jpg` | ambientCG, https://ambientcg.com | CC0 1.0 (`licenses/CC0-1.0.txt`) | Resized and renamed. |
 | puppeteer-core (installed by `npm install`, not included) | `node_modules/` | Google | Apache-2.0 | None. |
+
+## The example picture
+
+`docs/example-covered-his-sons.jpg` shows four stills from "He covered his sons", an earlier film by klien made with
+this engine. It is a picture only: none of that film's script, voice, sound or video is in this repository.
+
+- The film retells a Short by the YouTube creator Tyler (youtube.com/shorts/o6q2CjYHFCQ). The caption words in the
+  picture follow that Short.
+- The three boys in it wear hair from the Roblox catalog: " Short Black Hair" by vhex's Area, "Brown Messy Hair" by
+  Main Apparel and "Black Curly Hair" by Virelia UGC. Those items are pictured, not included; the skill builds hair in
+  code and cannot make them.
 
 ## Tools the skill can call but does not include
 
