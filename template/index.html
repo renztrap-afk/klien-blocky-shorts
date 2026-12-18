@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Blocky short</title>
+<style>
+  @font-face { font-family: MontserratB; src: url(assets/fonts/Montserrat-Bold.ttf); font-weight: 700; }
+  html, body { margin: 0; height: 100%; background: #0b0b0d; overflow: hidden; color: #e8e8ea; font: 14px/1.45 system-ui, "Segoe UI", sans-serif; }
+  canvas { display: block; height: 100vh; width: 56.25vh; max-width: 100vw; max-height: 177.78vw; margin: auto; }
+  body.full canvas { width: 1080px; height: 1920px; max-width: none; max-height: none; margin: 0; }
+  body.ui canvas { height: calc(100vh - 52px); width: calc((100vh - 52px) * 0.5625); margin: 0 0 0 max(0px, calc((100vw - 320px - (100vh - 52px) * 0.5625) / 2)); }
+  #err { display: none; position: fixed; inset: 0; z-index: 9; background: #1a0d0d; color: #ffd9d4; padding: 32px; white-space: pre-wrap; font: 15px/1.5 ui-monospace, Consolas, monospace; overflow: auto; }
+  .bar { position: fixed; left: 0; right: 0; bottom: 0; height: 52px; display: flex; align-items: center; gap: 10px; padding: 0 12px; background: #17171b; border-top: 1px solid #2a2a31; box-sizing: border-box; }
+  .bar input { flex: 1; accent-color: #23fd00; } .time { font: 12px ui-monospace, Consolas, monospace; min-width: 190px; white-space: pre; }
+  button { background: #25252c; color: inherit; border: 1px solid #34343d; border-radius: 6px; padding: 6px 10px; font: inherit; cursor: pointer; } button:hover { background: #2e2e37; } button.on { border-color: #23fd00; color: #23fd00; }
+  .play { width: 44px; font-size: 16px; }
+  .side { position: fixed; top: 0; right: 0; bottom: 52px; width: 320px; padding: 14px; box-sizing: border-box; overflow: auto; background: #121215; border-left: 1px solid #2a2a31; }
+  .side h1 { font-size: 16px; margin: 0 0 10px; } .note { white-space: pre-wrap; background: #2b2410; color: #ffe08a; border-radius: 6px; padding: 8px 10px; margin-bottom: 10px; font-size: 12px; }
+  .shot { display: flex; justify-content: space-between; gap: 8px; width: 100%; margin-bottom: 4px; text-align: left; } .shot i { font-style: normal; opacity: .6; font-size: 12px; white-space: nowrap; } .keys { opacity: .55; font-size: 12px; }
+  @media (max-width: 760px) { .side { display: none; } body.ui canvas { margin: 0 auto; } }
+</style>
+<script type="importmap">{ "imports": { "three": "./vendor/three.module.js", "three/addons/": "./vendor/addons/" } }</script>
+</head>
+<body>
+<canvas id="c" width="1080" height="1920"></canvas>
+<div id="err"></div>
+<script>if (/q=final/.test(location.search)) document.body.className = 'full';</script>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "name": "klien-blocky-shorts",
+  "version": "1.0.0",
+  "description": "A Claude skill that makes vertical story Shorts with blocky, bendy-limbed people in detailed sets, written as three.js code and rendered on your own computer.",
+  "license": "MIT",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "check": "node tools/check-setup.mjs",
+    "new": "node tools/new-film.mjs",
+    "preview": "node tools/preview.mjs",
+    "stills": "node tools/stills.mjs"
+  },
+  "dependencies": {
+    "puppeteer-core": "^25.0.0"
+  }
+}

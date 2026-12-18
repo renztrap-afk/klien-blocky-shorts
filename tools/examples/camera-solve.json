@@ -1,0 +1,71 @@
+{
+ "about": "An example to run: node tools/solve-camera.mjs tools/examples/camera-solve.json. The points are corners of the clinic set; the pixel positions were made by two invented cameras, so the answer is known: wide stands at [-3, 5.5, 29] with f 1900, side at [-12, 9, 15] with f 1250, the table's far edge is at z 10.94 and the door's far side at z 8.43.",
+ "image": [1080, 1920],
+ "lens": {
+  "k": 0.2224,
+  "solve": false
+ },
+ "unknowns": {
+  "tableFarEdge": 9
+ },
+ "points": {
+  "winBL": [-5.37, 0.5, 0],
+  "winBR": [5.37, 0.5, 0],
+  "winTL": [-5.37, 9.62, 0],
+  "winTR": [5.37, 9.62, 0],
+  "couchBackL": [-8.52, 3.99, 1.57],
+  "couchBackR": [8.54, 3.99, 1.57],
+  "couchSeatFrontL": [-7.73, 2.04, 4.58],
+  "couchSeatFrontR": [7.75, 2.04, 4.58],
+  "tableNearL": [-2.92, 2.22, 13.66],
+  "tableNearR": [2.68, 2.22, 13.66],
+  "tableFarL": [-2.92, 2.22, "tableFarEdge"],
+  "tableFarR": [2.68, 2.22, "tableFarEdge"],
+  "tableFootNearR": [2.68, 0, 13.66],
+  "doorTopNear": [10.85, 8.25, 13.73],
+  "doorTopFar": [10.85, 8.25, null],
+  "doorFootFar": [10.85, 0, null],
+  "cornerFloorR": [10.85, 0, 0]
+ },
+ "frames": [
+  {
+   "name": "wide",
+   "guess": {
+    "from": [-1, 6.5, 26],
+    "to": [0, 3, 4],
+    "f": 1500
+   },
+   "see": {
+    "winBL": [169, 1189],
+    "winBR": [867, 1175],
+    "winTL": [161, 571],
+    "winTR": [875, 583],
+    "tableNearL": [338, 1263],
+    "tableNearR": [1016, 1249],
+    "tableFarL": [338, 1201],
+    "tableFarR": [914, 1192],
+    "tableFootNearR": [1019, 1520]
+   }
+  },
+  {
+   "name": "side",
+   "guess": {
+    "from": [-10, 10, 12],
+    "to": [0, 3, 4],
+    "f": 1500
+   },
+   "see": {
+    "winBR": [358, 1021],
+    "winTR": [334, 508],
+    "couchBackR": [517, 826],
+    "couchSeatFrontR": [628, 955],
+    "tableNearL": [1021, 1481],
+    "tableFarL": [689, 1350],
+    "tableFarR": [884, 1127],
+    "doorTopFar": [928, 598],
+    "doorFootFar": [879, 1048],
+    "cornerFloorR": [514, 972]
+   }
+  }
+ ]
+}

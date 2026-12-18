@@ -1,0 +1,5 @@
+{
+  "name": "blocky-short-film",
+  "private": true,
+  "scripts": { "render": "node render.js" }
+}

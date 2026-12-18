@@ -1,0 +1,13 @@
+node_modules/
+# things the tools make inside the demo film
+template/render/
+template/stills/
+template/snaps/
+template/compare/
+template/audio/voice.wav
+template/audio/words.json
+template/audio/stems/
+template/.blocky.json
+*.log
+.DS_Store
+Thumbs.db
